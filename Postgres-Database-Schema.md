@@ -12,6 +12,6 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-## liked_songs
+## songs
 
 ## playlists
