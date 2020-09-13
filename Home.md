@@ -5,7 +5,7 @@ Welcome to the Snobify wiki!
 
 Snobify Live
 
-* MVP List
+* [MVP List](https://github.com/drewshroyer/Snobify/wiki/MVP-List)
 * Schema
 * Sample State
 * Frontend Routes and components 
