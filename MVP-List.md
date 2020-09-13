@@ -1,0 +1,6 @@
+1. Hosting On Heroku (9/27/2020) 
+1. Song/Playlist CRUD (9/29/2020 2 days) 
+1. Search (9/31/2020 2 days) 
+1. Continuous play while navigating site (10/2/2020 2 days) 
+1. Following playlists/Friending users (10/5/2020 3 days) 
+1. Production README (10/5/2020 .5 days)
