@@ -1,4 +1,4 @@
-Welcome to the FaBIFY wiki!
+Welcome to the Fabify wiki!
 
 
 # Fabify Design Documents
