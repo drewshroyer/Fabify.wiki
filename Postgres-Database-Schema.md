@@ -23,15 +23,20 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
+* album_id references albums
+* artist_id references artists
+
 ## albums
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | name        | string    | not null                       |
-| artist_id   | integer   | not null, indexed, foreign key |
+| creator_id   | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
+
+* creator_id references artists
 
 ## artists
 
@@ -51,3 +56,5 @@
 | author_id   | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
+
+* author_id references users
