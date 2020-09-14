@@ -1,4 +1,4 @@
-Welcome to the Snobify wiki!
+Welcome to the FaBIFY wiki!
 
 
 # Fabify Design Documents
