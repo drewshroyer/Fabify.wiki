@@ -1,9 +1,9 @@
 Welcome to the Snobify wiki!
 
 
-# Snobify Design Documents
+# Fabify Design Documents
 
-Snobify Live
+Fabify Live
 
 * [MVP List](https://github.com/drewshroyer/Snobify/wiki/MVP-List)
 * [Schema](https://github.com/drewshroyer/Snobify/wiki/Postgres-Database-Schema)
