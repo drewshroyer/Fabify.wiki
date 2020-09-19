@@ -9,13 +9,18 @@ The Fabify components are organized as follows:
 The following routes, defined in ```App```, will render components between NavBar and Footer.
 
 1. HomePage ```/```
-1. Login  ```/login```
-* SessionForm
-1. SignUp  ```/SignUp```
-* SessionForm
-1. Search ```/search```
-1. library ```/library```
-* songs ```/songs```
-* playlists ```/playlists```
-* artists ```/artists```
-* albums ```/albums```
+2. Login  ```/login```
++ SessionForm
+3. SignUp  ```/SignUp```
++ SessionForm
+4. Search ```/search```
+5. library ```/collection```
++ songs ```/collection/songs```
++ playlists ```/collection/playlists```
++ artists ```/collection/artists```
++ albums ```/collection/albums```
++ podcasts ```/collection/podcasts```
+6. Specified Playlist 
++ ```/playlist/playlistId```
+7. LikedSongs 
++ ```/collection/tracks```
