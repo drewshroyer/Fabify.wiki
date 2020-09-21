@@ -57,4 +57,14 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
+## playlists_tracks_many_to_many_joins_table
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| song_id     | integer   | not null                       |
+| playlist_id | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
 * author_id references users
