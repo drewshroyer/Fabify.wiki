@@ -59,7 +59,7 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-## playlists_tracks_many_to_many_joins_table
+## playlist_songs
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
